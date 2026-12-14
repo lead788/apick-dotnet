@@ -1,0 +1,38 @@
+name: publish-nuget
+
+# NuGet 게시. 태그 v* 를 푸시하면 시험 후 게시한다(저장소 변수 NUGET_PUBLISH_ENABLED 가 true 일 때만).
+# NuGet Trusted Publishing(OIDC)을 쓰므로 장기 API 키를 저장소에 두지 않는다.
+# 준비물(사용자가 nuget.org 에서 등록): Trusted Publishing 정책(저장소 lead788/apick-dotnet, 워크플로 publish-nuget.yml),
+#   저장소 비밀값 NUGET_USER(nuget.org 사용자 이름).
+# 정책을 쓰지 않을 때는 대신 비밀값 NUGET_API_KEY 를 두고 아래 push 단계의 키를 바꾼다.
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    if: ${{ vars.NUGET_PUBLISH_ENABLED == 'true' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: Test
+        run: dotnet test tests/Apick.Api.Tests -c Release
+      - name: Pack
+        run: dotnet pack src/Apick.Api -c Release -o out
+      - name: NuGet login (OIDC)
+        id: login
+        uses: NuGet/login@v1
+        with:
+          user: ${{ secrets.NUGET_USER }}
+      - name: Push
+        run: dotnet nuget push "out/*.nupkg" --api-key "${{ steps.login.outputs.NUGET_API_KEY }}" --source https://api.nuget.org/v3/index.json --skip-duplicate

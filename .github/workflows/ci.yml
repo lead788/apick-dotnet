@@ -1,0 +1,26 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.0.x
+      - name: Test
+        run: dotnet test tests/Apick.Api.Tests -c Release
+      - name: Pack (net8.0 and net6.0)
+        run: dotnet pack src/Apick.Api -c Release -o out
+      - name: Check package contents
+        run: |
+          unzip -l out/Apick.Api.1.0.0.nupkg | grep -E "lib/net8.0/Apick.Api.dll|lib/net6.0/Apick.Api.dll|README.md"
