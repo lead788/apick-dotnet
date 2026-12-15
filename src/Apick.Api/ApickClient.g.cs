@@ -643,10 +643,6 @@ public sealed partial class ApickClient
     public Task<ApickResult> RequestResidentRegistrationChoAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("requestResidentRegistrationCho", parameters, idempotencyKey, cancellationToken);
 
-    /// <summary>POST /rest/req_gov24_bundle</summary>
-    public Task<ApickResult> RequestGov24BundleAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("requestGov24Bundle", parameters, idempotencyKey, cancellationToken);
-
     /// <summary>POST /rest/req_vehicle_register_doc</summary>
     public Task<ApickResult> RequestVehicleRegisterDocAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("requestVehicleRegisterDoc", parameters, idempotencyKey, cancellationToken);
@@ -654,14 +650,6 @@ public sealed partial class ApickClient
     /// <summary>POST /rest/req_nps_bundle</summary>
     public Task<ApickResult> RequestNpsBundleAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("requestNpsBundle", parameters, idempotencyKey, cancellationToken);
-
-    /// <summary>POST /rest/req_hometax_bundle</summary>
-    public Task<ApickResult> RequestHometaxBundleAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("requestHometaxBundle", parameters, idempotencyKey, cancellationToken);
-
-    /// <summary>POST /rest/req_hometax_biz_bundle</summary>
-    public Task<ApickResult> RequestHometaxBizBundleAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("requestHometaxBizBundle", parameters, idempotencyKey, cancellationToken);
 
     /// <summary>POST /rest/req_efine_license_info</summary>
     public Task<ApickResult> RequestEfineLicenseInfoAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
