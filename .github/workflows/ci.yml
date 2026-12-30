@@ -23,4 +23,4 @@ jobs:
         run: dotnet pack src/Apick.Api -c Release -o out
       - name: Check package contents
         run: |
-          unzip -l out/Apick.Api.1.0.0.nupkg | grep -E "lib/net8.0/Apick.Api.dll|lib/net6.0/Apick.Api.dll|README.md"
+          unzip -l out/Apick.Api.*.nupkg | grep -E "lib/net8.0/Apick.Api.dll|lib/net6.0/Apick.Api.dll|README.md"
