@@ -101,7 +101,7 @@ public sealed partial class ApickClient : IDisposable
             return Uri.EscapeDataString(id);
         });
 
-        var binaryLike = def.Output == "binary" || def.Output == "registry";
+        var binaryLike = def.Output == "binary" || def.Output == "registry" || def.Output == "auto";
         var limit = _timeout ?? TimeSpan.FromMilliseconds(def.TimeoutMs);
         var url = _baseUrl + endpoint;
 
@@ -181,7 +181,7 @@ public sealed partial class ApickClient : IDisposable
         var registry = def.Output == "registry";
         var binary = def.Output == "binary";
 
-        if ((registry || binary) && !isJson && ok)
+        if ((registry || binary || def.Output == "auto") && !isJson && ok)
         {
             var registryIssue = name == "createRegistryRealestateJob" || name == "createRegistryCorporateJob";
             return new ApickResult(status, null, null, bytes, mediaType.Length == 0 ? "application/octet-stream" : mediaType,
