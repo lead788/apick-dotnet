@@ -735,5 +735,7 @@ internal static class ApickServices
         ["llmChat"] = new ApickServiceDef("/rest/llm/chat", "json", "POST", false, 620000),
         ["llmSessions"] = new ApickServiceDef("/rest/llm/sessions/create", "json", "POST", false, 35000),
         ["textPronunciation"] = new ApickServiceDef("/rest/llm/text_pronunciation", "json", "POST", false, 140000),
+        ["imageBatchStatus"] = new ApickServiceDef("/rest/image-generation/jobs/{job_id}", "json", "GET", false, 35000),
+        ["imageBatchResult"] = new ApickServiceDef("/rest/image-generation/jobs/{job_id}/images/{index}", "auto", "GET", false, 35000),
     };
 }

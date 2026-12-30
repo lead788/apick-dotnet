@@ -361,7 +361,7 @@
   },
   {
     "name": "courtAuctionJob",
-    "endpoint": "/rest/court_auction_jobs",
+    "endpoint": "/rest/court_auction_jobs/{jobId}",
     "output": "json",
     "method": "GET",
     "json": false,
@@ -369,7 +369,7 @@
   },
   {
     "name": "courtAuctionJobFile",
-    "endpoint": "/rest/court_auction_jobs",
+    "endpoint": "/rest/court_auction_jobs/{jobId}/file",
     "output": "binary",
     "method": "GET",
     "json": false,
@@ -5822,5 +5822,21 @@
     "method": "POST",
     "json": false,
     "timeoutMs": 140000
+  },
+  {
+    "name": "imageBatchStatus",
+    "endpoint": "/rest/image-generation/jobs/{job_id}",
+    "output": "json",
+    "method": "GET",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "imageBatchResult",
+    "endpoint": "/rest/image-generation/jobs/{job_id}/images/{index}",
+    "output": "auto",
+    "method": "GET",
+    "json": false,
+    "timeoutMs": 35000
   }
 ]

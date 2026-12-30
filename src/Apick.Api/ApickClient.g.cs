@@ -2918,4 +2918,12 @@ public sealed partial class ApickClient
     /// <summary>POST /rest/llm/text_pronunciation</summary>
     public Task<ApickResult> TextPronunciationAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("textPronunciation", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>GET /rest/image-generation/jobs/{job_id}</summary>
+    public Task<ApickResult> ImageBatchStatusAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("imageBatchStatus", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>GET /rest/image-generation/jobs/{job_id}/images/{index} (auto)</summary>
+    public Task<ApickResult> ImageBatchResultAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("imageBatchResult", parameters, idempotencyKey, cancellationToken);
 }
