@@ -187,6 +187,14 @@ public sealed partial class ApickClient
     public Task<ApickResult> CourtAuctionDocsStatusAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("courtAuctionDocsStatus", parameters, idempotencyKey, cancellationToken);
 
+    /// <summary>POST /rest/court_auction_appraisal</summary>
+    public Task<ApickResult> CourtAuctionAppraisalAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("courtAuctionAppraisal", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/court_auction_appraisal/status</summary>
+    public Task<ApickResult> CourtAuctionAppraisalStatusAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("courtAuctionAppraisalStatus", parameters, idempotencyKey, cancellationToken);
+
     /// <summary>GET /rest/court_auction_jobs/{jobId}</summary>
     public Task<ApickResult> CourtAuctionJobAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("courtAuctionJob", parameters, idempotencyKey, cancellationToken);
@@ -227,6 +235,10 @@ public sealed partial class ApickClient
     public Task<ApickResult> RegistryDocVerifyAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("registryDocVerify", parameters, idempotencyKey, cancellationToken);
 
+    /// <summary>POST /rest/registry_pdf_parse</summary>
+    public Task<ApickResult> RegistryPdfParseAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("registryPdfParse", parameters, idempotencyKey, cancellationToken);
+
     /// <summary>POST /rest/corp_finance</summary>
     public Task<ApickResult> CorpFinanceAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("corpFinance", parameters, idempotencyKey, cancellationToken);
@@ -254,6 +266,70 @@ public sealed partial class ApickClient
     /// <summary>POST /rest/hipass_unpaid</summary>
     public Task<ApickResult> HipassUnpaidAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("hipassUnpaid", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/building_use_check</summary>
+    public Task<ApickResult> BuildingUseCheckAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("buildingUseCheck", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/registry_owner_match</summary>
+    public Task<ApickResult> RegistryOwnerMatchAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("registryOwnerMatch", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/registry_secured_rights</summary>
+    public Task<ApickResult> RegistrySecuredRightsAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("registrySecuredRights", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/registry_restrictions</summary>
+    public Task<ApickResult> RegistryRestrictionsAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("registryRestrictions", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/pkg_jeonse_registry_check</summary>
+    public Task<ApickResult> JeonseRegistryCheckAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("jeonseRegistryCheck", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/debarred_check</summary>
+    public Task<ApickResult> DebarredCheckAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("debarredCheck", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/vehicle_flood_check</summary>
+    public Task<ApickResult> VehicleFloodCheckAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("vehicleFloodCheck", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/vehicle_recall_check</summary>
+    public Task<ApickResult> VehicleRecallCheckAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("vehicleRecallCheck", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/pkg_used_car_check</summary>
+    public Task<ApickResult> UsedCarCheckAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("usedCarCheck", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/registry_trust_check</summary>
+    public Task<ApickResult> RegistryTrustCheckAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("registryTrustCheck", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/registry_shared_ownership</summary>
+    public Task<ApickResult> RegistrySharedOwnershipAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("registrySharedOwnership", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/building_age_check</summary>
+    public Task<ApickResult> BuildingAgeCheckAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("buildingAgeCheck", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/biz_active_check</summary>
+    public Task<ApickResult> BizActiveCheckAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("bizActiveCheck", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/biz_ceo_match</summary>
+    public Task<ApickResult> BizCeoMatchAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("bizCeoMatch", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/pkg_partner_onboarding</summary>
+    public Task<ApickResult> PartnerOnboardingCheckAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("partnerOnboardingCheck", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/pkg_sale_registry_check</summary>
+    public Task<ApickResult> SaleRegistryCheckAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("saleRegistryCheck", parameters, idempotencyKey, cancellationToken);
 
     /// <summary>POST /rest/vehicle_tax_calc</summary>
     public Task<ApickResult> VehicleTaxCalcAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
@@ -583,6 +659,10 @@ public sealed partial class ApickClient
     public Task<ApickResult> RequestDrivingLicenseAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("requestDrivingLicense", parameters, idempotencyKey, cancellationToken);
 
+    /// <summary>POST /rest/req_driving_license_valid</summary>
+    public Task<ApickResult> RequestDrivingLicenseValidAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("requestDrivingLicenseValid", parameters, idempotencyKey, cancellationToken);
+
     /// <summary>POST /rest/req_health_checkup</summary>
     public Task<ApickResult> RequestHealthCheckupAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("requestHealthCheckup", parameters, idempotencyKey, cancellationToken);
@@ -643,6 +723,10 @@ public sealed partial class ApickClient
     public Task<ApickResult> RequestResidentRegistrationChoAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("requestResidentRegistrationCho", parameters, idempotencyKey, cancellationToken);
 
+    /// <summary>POST /rest/req_gov24_bundle</summary>
+    public Task<ApickResult> RequestGov24BundleAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("requestGov24Bundle", parameters, idempotencyKey, cancellationToken);
+
     /// <summary>POST /rest/req_vehicle_register_doc</summary>
     public Task<ApickResult> RequestVehicleRegisterDocAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("requestVehicleRegisterDoc", parameters, idempotencyKey, cancellationToken);
@@ -650,6 +734,14 @@ public sealed partial class ApickClient
     /// <summary>POST /rest/req_nps_bundle</summary>
     public Task<ApickResult> RequestNpsBundleAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("requestNpsBundle", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/req_hometax_bundle</summary>
+    public Task<ApickResult> RequestHometaxBundleAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("requestHometaxBundle", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/req_hometax_biz_bundle</summary>
+    public Task<ApickResult> RequestHometaxBizBundleAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("requestHometaxBizBundle", parameters, idempotencyKey, cancellationToken);
 
     /// <summary>POST /rest/req_efine_license_info</summary>
     public Task<ApickResult> RequestEfineLicenseInfoAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
@@ -875,86 +967,6 @@ public sealed partial class ApickClient
     public Task<ApickResult> JinaDeepSearchAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("jinaDeepSearch", parameters, idempotencyKey, cancellationToken);
 
-    /// <summary>POST /rest/court_auction_appraisal</summary>
-    public Task<ApickResult> CourtAuctionAppraisalAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("courtAuctionAppraisal", parameters, idempotencyKey, cancellationToken);
-
-    /// <summary>POST /rest/court_auction_appraisal/status</summary>
-    public Task<ApickResult> CourtAuctionAppraisalStatusAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("courtAuctionAppraisalStatus", parameters, idempotencyKey, cancellationToken);
-
-    /// <summary>POST /rest/registry_pdf_parse</summary>
-    public Task<ApickResult> RegistryPdfParseAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("registryPdfParse", parameters, idempotencyKey, cancellationToken);
-
-    /// <summary>POST /rest/building_use_check</summary>
-    public Task<ApickResult> BuildingUseCheckAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("buildingUseCheck", parameters, idempotencyKey, cancellationToken);
-
-    /// <summary>POST /rest/registry_owner_match</summary>
-    public Task<ApickResult> RegistryOwnerMatchAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("registryOwnerMatch", parameters, idempotencyKey, cancellationToken);
-
-    /// <summary>POST /rest/registry_secured_rights</summary>
-    public Task<ApickResult> RegistrySecuredRightsAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("registrySecuredRights", parameters, idempotencyKey, cancellationToken);
-
-    /// <summary>POST /rest/registry_restrictions</summary>
-    public Task<ApickResult> RegistryRestrictionsAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("registryRestrictions", parameters, idempotencyKey, cancellationToken);
-
-    /// <summary>POST /rest/pkg_jeonse_registry_check</summary>
-    public Task<ApickResult> JeonseRegistryCheckAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("jeonseRegistryCheck", parameters, idempotencyKey, cancellationToken);
-
-    /// <summary>POST /rest/debarred_check</summary>
-    public Task<ApickResult> DebarredCheckAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("debarredCheck", parameters, idempotencyKey, cancellationToken);
-
-    /// <summary>POST /rest/vehicle_flood_check</summary>
-    public Task<ApickResult> VehicleFloodCheckAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("vehicleFloodCheck", parameters, idempotencyKey, cancellationToken);
-
-    /// <summary>POST /rest/vehicle_recall_check</summary>
-    public Task<ApickResult> VehicleRecallCheckAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("vehicleRecallCheck", parameters, idempotencyKey, cancellationToken);
-
-    /// <summary>POST /rest/pkg_used_car_check</summary>
-    public Task<ApickResult> UsedCarCheckAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("usedCarCheck", parameters, idempotencyKey, cancellationToken);
-
-    /// <summary>POST /rest/registry_trust_check</summary>
-    public Task<ApickResult> RegistryTrustCheckAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("registryTrustCheck", parameters, idempotencyKey, cancellationToken);
-
-    /// <summary>POST /rest/registry_shared_ownership</summary>
-    public Task<ApickResult> RegistrySharedOwnershipAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("registrySharedOwnership", parameters, idempotencyKey, cancellationToken);
-
-    /// <summary>POST /rest/building_age_check</summary>
-    public Task<ApickResult> BuildingAgeCheckAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("buildingAgeCheck", parameters, idempotencyKey, cancellationToken);
-
-    /// <summary>POST /rest/biz_active_check</summary>
-    public Task<ApickResult> BizActiveCheckAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("bizActiveCheck", parameters, idempotencyKey, cancellationToken);
-
-    /// <summary>POST /rest/biz_ceo_match</summary>
-    public Task<ApickResult> BizCeoMatchAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("bizCeoMatch", parameters, idempotencyKey, cancellationToken);
-
-    /// <summary>POST /rest/pkg_partner_onboarding</summary>
-    public Task<ApickResult> PartnerOnboardingCheckAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("partnerOnboardingCheck", parameters, idempotencyKey, cancellationToken);
-
-    /// <summary>POST /rest/pkg_sale_registry_check</summary>
-    public Task<ApickResult> SaleRegistryCheckAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("saleRegistryCheck", parameters, idempotencyKey, cancellationToken);
-
-    /// <summary>POST /rest/req_driving_license_valid</summary>
-    public Task<ApickResult> RequestDrivingLicenseValidAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("requestDrivingLicenseValid", parameters, idempotencyKey, cancellationToken);
-
     /// <summary>POST /rest/public_price</summary>
     public Task<ApickResult> PublicPriceAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("publicPrice", parameters, idempotencyKey, cancellationToken);
@@ -1018,6 +1030,10 @@ public sealed partial class ApickClient
     /// <summary>POST /rest/geocode</summary>
     public Task<ApickResult> GeocodeAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("geocode", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/biz_search_pro</summary>
+    public Task<ApickResult> BizSearchProAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("bizSearchPro", parameters, idempotencyKey, cancellationToken);
 
     /// <summary>POST /rest/biz_search_marketing</summary>
     public Task<ApickResult> BizSearchMarketingAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
@@ -1403,6 +1419,10 @@ public sealed partial class ApickClient
     public Task<ApickResult> AuctionInsightAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("auctionInsight", parameters, idempotencyKey, cancellationToken);
 
+    /// <summary>POST /rest/ (auto)</summary>
+    public Task<ApickResult> CallApiAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("callApi", parameters, idempotencyKey, cancellationToken);
+
     /// <summary>POST /rest/req_nhis_premium_arrears_check</summary>
     public Task<ApickResult> RequestNhisPremiumArrearsCheckAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("requestNhisPremiumArrearsCheck", parameters, idempotencyKey, cancellationToken);
@@ -1695,10 +1715,6 @@ public sealed partial class ApickClient
     public Task<ApickResult> ChargingStationAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("chargingStation", parameters, idempotencyKey, cancellationToken);
 
-    /// <summary>POST /rest/fuel_price</summary>
-    public Task<ApickResult> FuelPriceAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("fuelPrice", parameters, idempotencyKey, cancellationToken);
-
     /// <summary>POST /rest/corp_outline_lookup</summary>
     public Task<ApickResult> CorpOutlineLookupAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("corpOutlineLookup", parameters, idempotencyKey, cancellationToken);
@@ -1807,9 +1823,69 @@ public sealed partial class ApickClient
     public Task<ApickResult> BankCodeAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("bankCode", parameters, idempotencyKey, cancellationToken);
 
-    /// <summary>POST /rest/crypto_market</summary>
-    public Task<ApickResult> CryptoMarketAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("cryptoMarket", parameters, idempotencyKey, cancellationToken);
+    /// <summary>POST /rest/seomin_loan_products</summary>
+    public Task<ApickResult> SeominLoanProductsAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("seominLoanProducts", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/fund_products</summary>
+    public Task<ApickResult> FundProductsAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("fundProducts", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/disclosure_info</summary>
+    public Task<ApickResult> DisclosureInfoAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("disclosureInfo", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/stock_issuance</summary>
+    public Task<ApickResult> StockIssuanceAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("stockIssuance", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/governance_disclosure</summary>
+    public Task<ApickResult> GovernanceDisclosureAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("governanceDisclosure", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/market_other_disclosure</summary>
+    public Task<ApickResult> MarketOtherDisclosureAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("marketOtherDisclosure", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/retirement_pension_products</summary>
+    public Task<ApickResult> RetirementPensionProductsAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("retirementPensionProducts", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/variable_insurance_products</summary>
+    public Task<ApickResult> VariableInsuranceProductsAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("variableInsuranceProducts", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/market_statistics</summary>
+    public Task<ApickResult> MarketStatisticsAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("marketStatistics", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/derivative_statistics</summary>
+    public Task<ApickResult> DerivativeStatisticsAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("derivativeStatistics", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/trade_fx_rate</summary>
+    public Task<ApickResult> TradeFxRateAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("tradeFxRate", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/rent_loan_rate</summary>
+    public Task<ApickResult> RentLoanRateAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("rentLoanRate", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/rent_loan_rate_by_segment</summary>
+    public Task<ApickResult> RentLoanRateBySegmentAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("rentLoanRateBySegment", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/u_loan_rate</summary>
+    public Task<ApickResult> ULoanRateAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("uLoanRate", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/mortgage_sales_by_region</summary>
+    public Task<ApickResult> MortgageSalesByRegionAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("mortgageSalesByRegion", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/corp_financial_statements</summary>
+    public Task<ApickResult> CorpFinancialStatementsAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("corpFinancialStatements", parameters, idempotencyKey, cancellationToken);
 
     /// <summary>POST /rest/loan_interest_rate</summary>
     public Task<ApickResult> LoanInterestRateAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
@@ -2235,6 +2311,18 @@ public sealed partial class ApickClient
     public Task<ApickResult> RequestLottecardBizCardLimitAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("requestLottecardBizCardLimit", parameters, idempotencyKey, cancellationToken);
 
+    /// <summary>POST /rest/req_samsungcard_biz_card_list</summary>
+    public Task<ApickResult> RequestSamsungcardBizCardListAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("requestSamsungcardBizCardList", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/req_samsungcard_biz_transaction_history</summary>
+    public Task<ApickResult> RequestSamsungcardBizTransactionHistoryAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("requestSamsungcardBizTransactionHistory", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/req_samsungcard_biz_card_limit</summary>
+    public Task<ApickResult> RequestSamsungcardBizCardLimitAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("requestSamsungcardBizCardLimit", parameters, idempotencyKey, cancellationToken);
+
     /// <summary>POST /rest/req_wooricard_biz_card_list</summary>
     public Task<ApickResult> RequestWooricardBizCardListAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("requestWooricardBizCardList", parameters, idempotencyKey, cancellationToken);
@@ -2258,6 +2346,18 @@ public sealed partial class ApickClient
     /// <summary>POST /rest/req_nhcard_biz_card_limit</summary>
     public Task<ApickResult> RequestNhcardBizCardLimitAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("requestNhcardBizCardLimit", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/req_hyundaicard_biz_card_list</summary>
+    public Task<ApickResult> RequestHyundaicardBizCardListAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("requestHyundaicardBizCardList", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/req_hyundaicard_biz_transaction_history</summary>
+    public Task<ApickResult> RequestHyundaicardBizTransactionHistoryAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("requestHyundaicardBizTransactionHistory", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/req_hyundaicard_biz_card_limit</summary>
+    public Task<ApickResult> RequestHyundaicardBizCardLimitAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("requestHyundaicardBizCardLimit", parameters, idempotencyKey, cancellationToken);
 
     /// <summary>POST /rest/req_woori_biz_account_list</summary>
     public Task<ApickResult> RequestWooriBizAccountListAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
@@ -2791,6 +2891,10 @@ public sealed partial class ApickClient
     public Task<ApickResult> GoogleLensSearchAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("googleLensSearch", parameters, idempotencyKey, cancellationToken);
 
+    /// <summary>POST /rest/crawl_youtube</summary>
+    public Task<ApickResult> CrawlYoutubeAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("crawlYoutube", parameters, idempotencyKey, cancellationToken);
+
     /// <summary>POST /rest/url_to_markdown</summary>
     public Task<ApickResult> UrlToMarkdownAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("urlToMarkdown", parameters, idempotencyKey, cancellationToken);
@@ -2911,14 +3015,6 @@ public sealed partial class ApickClient
     public Task<ApickResult> LlmChatAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("llmChat", parameters, idempotencyKey, cancellationToken);
 
-    /// <summary>POST /rest/llm/sessions/create</summary>
-    public Task<ApickResult> LlmSessionsAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("llmSessions", parameters, idempotencyKey, cancellationToken);
-
-    /// <summary>POST /rest/llm/text_pronunciation</summary>
-    public Task<ApickResult> TextPronunciationAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
-        => CallAsync("textPronunciation", parameters, idempotencyKey, cancellationToken);
-
     /// <summary>GET /rest/image-generation/jobs/{job_id}</summary>
     public Task<ApickResult> ImageBatchStatusAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("imageBatchStatus", parameters, idempotencyKey, cancellationToken);
@@ -2926,4 +3022,12 @@ public sealed partial class ApickClient
     /// <summary>GET /rest/image-generation/jobs/{job_id}/images/{index} (auto)</summary>
     public Task<ApickResult> ImageBatchResultAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
         => CallAsync("imageBatchResult", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/llm/sessions/create</summary>
+    public Task<ApickResult> LlmSessionsAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("llmSessions", parameters, idempotencyKey, cancellationToken);
+
+    /// <summary>POST /rest/llm/text_pronunciation</summary>
+    public Task<ApickResult> TextPronunciationAsync(IDictionary<string, object?>? parameters = null, string? idempotencyKey = null, CancellationToken cancellationToken = default)
+        => CallAsync("textPronunciation", parameters, idempotencyKey, cancellationToken);
 }

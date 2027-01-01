@@ -360,6 +360,22 @@
     "timeoutMs": 20000
   },
   {
+    "name": "courtAuctionAppraisal",
+    "endpoint": "/rest/court_auction_appraisal",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "courtAuctionAppraisalStatus",
+    "endpoint": "/rest/court_auction_appraisal/status",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 20000
+  },
+  {
     "name": "courtAuctionJob",
     "endpoint": "/rest/court_auction_jobs/{jobId}",
     "output": "json",
@@ -440,6 +456,14 @@
     "timeoutMs": 30000
   },
   {
+    "name": "registryPdfParse",
+    "endpoint": "/rest/registry_pdf_parse",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 65000
+  },
+  {
     "name": "corpFinance",
     "endpoint": "/rest/corp_finance",
     "output": "json",
@@ -494,6 +518,134 @@
     "method": "POST",
     "json": false,
     "timeoutMs": 30000
+  },
+  {
+    "name": "buildingUseCheck",
+    "endpoint": "/rest/building_use_check",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 40000
+  },
+  {
+    "name": "registryOwnerMatch",
+    "endpoint": "/rest/registry_owner_match",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "registrySecuredRights",
+    "endpoint": "/rest/registry_secured_rights",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "registryRestrictions",
+    "endpoint": "/rest/registry_restrictions",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "jeonseRegistryCheck",
+    "endpoint": "/rest/pkg_jeonse_registry_check",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 45000
+  },
+  {
+    "name": "debarredCheck",
+    "endpoint": "/rest/debarred_check",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "vehicleFloodCheck",
+    "endpoint": "/rest/vehicle_flood_check",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 45000
+  },
+  {
+    "name": "vehicleRecallCheck",
+    "endpoint": "/rest/vehicle_recall_check",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "usedCarCheck",
+    "endpoint": "/rest/pkg_used_car_check",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "registryTrustCheck",
+    "endpoint": "/rest/registry_trust_check",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "registrySharedOwnership",
+    "endpoint": "/rest/registry_shared_ownership",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "buildingAgeCheck",
+    "endpoint": "/rest/building_age_check",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 40000
+  },
+  {
+    "name": "bizActiveCheck",
+    "endpoint": "/rest/biz_active_check",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 40000
+  },
+  {
+    "name": "bizCeoMatch",
+    "endpoint": "/rest/biz_ceo_match",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 40000
+  },
+  {
+    "name": "partnerOnboardingCheck",
+    "endpoint": "/rest/pkg_partner_onboarding",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 45000
+  },
+  {
+    "name": "saleRegistryCheck",
+    "endpoint": "/rest/pkg_sale_registry_check",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 45000
   },
   {
     "name": "vehicleTaxCalc",
@@ -1152,6 +1304,14 @@
     "timeoutMs": 35000
   },
   {
+    "name": "requestDrivingLicenseValid",
+    "endpoint": "/rest/req_driving_license_valid",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
     "name": "requestHealthCheckup",
     "endpoint": "/rest/req_health_checkup",
     "output": "json",
@@ -1272,6 +1432,14 @@
     "timeoutMs": 35000
   },
   {
+    "name": "requestGov24Bundle",
+    "endpoint": "/rest/req_gov24_bundle",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
     "name": "requestVehicleRegisterDoc",
     "endpoint": "/rest/req_vehicle_register_doc",
     "output": "json",
@@ -1286,6 +1454,22 @@
     "method": "POST",
     "json": false,
     "timeoutMs": 35000
+  },
+  {
+    "name": "requestHometaxBundle",
+    "endpoint": "/rest/req_hometax_bundle",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "requestHometaxBizBundle",
+    "endpoint": "/rest/req_hometax_biz_bundle",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 60000
   },
   {
     "name": "requestEfineLicenseInfo",
@@ -1736,166 +1920,6 @@
     "timeoutMs": 200000
   },
   {
-    "name": "courtAuctionAppraisal",
-    "endpoint": "/rest/court_auction_appraisal",
-    "output": "json",
-    "method": "POST",
-    "json": false,
-    "timeoutMs": 30000
-  },
-  {
-    "name": "courtAuctionAppraisalStatus",
-    "endpoint": "/rest/court_auction_appraisal/status",
-    "output": "json",
-    "method": "POST",
-    "json": false,
-    "timeoutMs": 20000
-  },
-  {
-    "name": "registryPdfParse",
-    "endpoint": "/rest/registry_pdf_parse",
-    "output": "json",
-    "method": "POST",
-    "json": false,
-    "timeoutMs": 65000
-  },
-  {
-    "name": "buildingUseCheck",
-    "endpoint": "/rest/building_use_check",
-    "output": "json",
-    "method": "POST",
-    "json": false,
-    "timeoutMs": 40000
-  },
-  {
-    "name": "registryOwnerMatch",
-    "endpoint": "/rest/registry_owner_match",
-    "output": "json",
-    "method": "POST",
-    "json": false,
-    "timeoutMs": 30000
-  },
-  {
-    "name": "registrySecuredRights",
-    "endpoint": "/rest/registry_secured_rights",
-    "output": "json",
-    "method": "POST",
-    "json": false,
-    "timeoutMs": 30000
-  },
-  {
-    "name": "registryRestrictions",
-    "endpoint": "/rest/registry_restrictions",
-    "output": "json",
-    "method": "POST",
-    "json": false,
-    "timeoutMs": 30000
-  },
-  {
-    "name": "jeonseRegistryCheck",
-    "endpoint": "/rest/pkg_jeonse_registry_check",
-    "output": "json",
-    "method": "POST",
-    "json": false,
-    "timeoutMs": 45000
-  },
-  {
-    "name": "debarredCheck",
-    "endpoint": "/rest/debarred_check",
-    "output": "json",
-    "method": "POST",
-    "json": false,
-    "timeoutMs": 30000
-  },
-  {
-    "name": "vehicleFloodCheck",
-    "endpoint": "/rest/vehicle_flood_check",
-    "output": "json",
-    "method": "POST",
-    "json": false,
-    "timeoutMs": 45000
-  },
-  {
-    "name": "vehicleRecallCheck",
-    "endpoint": "/rest/vehicle_recall_check",
-    "output": "json",
-    "method": "POST",
-    "json": false,
-    "timeoutMs": 60000
-  },
-  {
-    "name": "usedCarCheck",
-    "endpoint": "/rest/pkg_used_car_check",
-    "output": "json",
-    "method": "POST",
-    "json": false,
-    "timeoutMs": 60000
-  },
-  {
-    "name": "registryTrustCheck",
-    "endpoint": "/rest/registry_trust_check",
-    "output": "json",
-    "method": "POST",
-    "json": false,
-    "timeoutMs": 30000
-  },
-  {
-    "name": "registrySharedOwnership",
-    "endpoint": "/rest/registry_shared_ownership",
-    "output": "json",
-    "method": "POST",
-    "json": false,
-    "timeoutMs": 30000
-  },
-  {
-    "name": "buildingAgeCheck",
-    "endpoint": "/rest/building_age_check",
-    "output": "json",
-    "method": "POST",
-    "json": false,
-    "timeoutMs": 40000
-  },
-  {
-    "name": "bizActiveCheck",
-    "endpoint": "/rest/biz_active_check",
-    "output": "json",
-    "method": "POST",
-    "json": false,
-    "timeoutMs": 40000
-  },
-  {
-    "name": "bizCeoMatch",
-    "endpoint": "/rest/biz_ceo_match",
-    "output": "json",
-    "method": "POST",
-    "json": false,
-    "timeoutMs": 40000
-  },
-  {
-    "name": "partnerOnboardingCheck",
-    "endpoint": "/rest/pkg_partner_onboarding",
-    "output": "json",
-    "method": "POST",
-    "json": false,
-    "timeoutMs": 45000
-  },
-  {
-    "name": "saleRegistryCheck",
-    "endpoint": "/rest/pkg_sale_registry_check",
-    "output": "json",
-    "method": "POST",
-    "json": false,
-    "timeoutMs": 45000
-  },
-  {
-    "name": "requestDrivingLicenseValid",
-    "endpoint": "/rest/req_driving_license_valid",
-    "output": "json",
-    "method": "POST",
-    "json": false,
-    "timeoutMs": 35000
-  },
-  {
     "name": "publicPrice",
     "endpoint": "/rest/public_price",
     "output": "json",
@@ -2022,6 +2046,14 @@
     "method": "POST",
     "json": true,
     "timeoutMs": 55000
+  },
+  {
+    "name": "bizSearchPro",
+    "endpoint": "/rest/biz_search_pro",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 33000
   },
   {
     "name": "bizSearchMarketing",
@@ -2792,6 +2824,14 @@
     "timeoutMs": 130000
   },
   {
+    "name": "callApi",
+    "endpoint": "/rest/",
+    "output": "auto",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 120000
+  },
+  {
     "name": "requestNhisPremiumArrearsCheck",
     "endpoint": "/rest/req_nhis_premium_arrears_check",
     "output": "json",
@@ -3376,14 +3416,6 @@
     "timeoutMs": 35000
   },
   {
-    "name": "fuelPrice",
-    "endpoint": "/rest/fuel_price",
-    "output": "json",
-    "method": "POST",
-    "json": true,
-    "timeoutMs": 35000
-  },
-  {
     "name": "corpOutlineLookup",
     "endpoint": "/rest/corp_outline_lookup",
     "output": "json",
@@ -3600,12 +3632,132 @@
     "timeoutMs": 35000
   },
   {
-    "name": "cryptoMarket",
-    "endpoint": "/rest/crypto_market",
+    "name": "seominLoanProducts",
+    "endpoint": "/rest/seomin_loan_products",
     "output": "json",
     "method": "POST",
-    "json": false,
-    "timeoutMs": 35000
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "fundProducts",
+    "endpoint": "/rest/fund_products",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "disclosureInfo",
+    "endpoint": "/rest/disclosure_info",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "stockIssuance",
+    "endpoint": "/rest/stock_issuance",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "governanceDisclosure",
+    "endpoint": "/rest/governance_disclosure",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "marketOtherDisclosure",
+    "endpoint": "/rest/market_other_disclosure",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "retirementPensionProducts",
+    "endpoint": "/rest/retirement_pension_products",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "variableInsuranceProducts",
+    "endpoint": "/rest/variable_insurance_products",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "marketStatistics",
+    "endpoint": "/rest/market_statistics",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "derivativeStatistics",
+    "endpoint": "/rest/derivative_statistics",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "tradeFxRate",
+    "endpoint": "/rest/trade_fx_rate",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "rentLoanRate",
+    "endpoint": "/rest/rent_loan_rate",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "rentLoanRateBySegment",
+    "endpoint": "/rest/rent_loan_rate_by_segment",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "uLoanRate",
+    "endpoint": "/rest/u_loan_rate",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "mortgageSalesByRegion",
+    "endpoint": "/rest/mortgage_sales_by_region",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "corpFinancialStatements",
+    "endpoint": "/rest/corp_financial_statements",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
   },
   {
     "name": "loanInterestRate",
@@ -4456,6 +4608,30 @@
     "timeoutMs": 35000
   },
   {
+    "name": "requestSamsungcardBizCardList",
+    "endpoint": "/rest/req_samsungcard_biz_card_list",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestSamsungcardBizTransactionHistory",
+    "endpoint": "/rest/req_samsungcard_biz_transaction_history",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestSamsungcardBizCardLimit",
+    "endpoint": "/rest/req_samsungcard_biz_card_limit",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
     "name": "requestWooricardBizCardList",
     "endpoint": "/rest/req_wooricard_biz_card_list",
     "output": "json",
@@ -4498,6 +4674,30 @@
   {
     "name": "requestNhcardBizCardLimit",
     "endpoint": "/rest/req_nhcard_biz_card_limit",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestHyundaicardBizCardList",
+    "endpoint": "/rest/req_hyundaicard_biz_card_list",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestHyundaicardBizTransactionHistory",
+    "endpoint": "/rest/req_hyundaicard_biz_transaction_history",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestHyundaicardBizCardLimit",
+    "endpoint": "/rest/req_hyundaicard_biz_card_limit",
     "output": "json",
     "method": "POST",
     "json": false,
@@ -5568,6 +5768,14 @@
     "timeoutMs": 40000
   },
   {
+    "name": "crawlYoutube",
+    "endpoint": "/rest/crawl_youtube",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 50000
+  },
+  {
     "name": "urlToMarkdown",
     "endpoint": "/rest/url_to_markdown",
     "output": "json",
@@ -5808,22 +6016,6 @@
     "timeoutMs": 620000
   },
   {
-    "name": "llmSessions",
-    "endpoint": "/rest/llm/sessions/create",
-    "output": "json",
-    "method": "POST",
-    "json": false,
-    "timeoutMs": 35000
-  },
-  {
-    "name": "textPronunciation",
-    "endpoint": "/rest/llm/text_pronunciation",
-    "output": "json",
-    "method": "POST",
-    "json": false,
-    "timeoutMs": 140000
-  },
-  {
     "name": "imageBatchStatus",
     "endpoint": "/rest/image-generation/jobs/{job_id}",
     "output": "json",
@@ -5838,5 +6030,21 @@
     "method": "GET",
     "json": false,
     "timeoutMs": 35000
+  },
+  {
+    "name": "llmSessions",
+    "endpoint": "/rest/llm/sessions/create",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "textPronunciation",
+    "endpoint": "/rest/llm/text_pronunciation",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 140000
   }
 ]

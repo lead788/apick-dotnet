@@ -2,7 +2,7 @@
 
 한국어 | [English](#english)
 
-[에이픽(APICK)](https://apick.app) RESTful API를 .NET에서 호출하는 클라이언트입니다. 사업자 조회, 본인·신분증 확인, OCR, 택배 조회, 부동산·등기, 웹 페이지 읽기·검색·크롤링, AI 도구 등 730개 서비스를 한 클래스로 부릅니다. 외부 패키지 없이 `HttpClient` 만 씁니다(.NET 8 / .NET 6).
+[에이픽(APICK)](https://apick.app) RESTful API를 .NET에서 호출하는 클라이언트입니다. 사업자 조회, 본인·신분증 확인, OCR, 택배 조회, 부동산·등기, 웹 페이지 읽기·검색·크롤링, AI 도구 등 756개 서비스를 한 클래스로 부릅니다. 외부 패키지 없이 `HttpClient` 만 씁니다(.NET 8 / .NET 6).
 
 > API 키는 직접 발급받아 넣어야 합니다. 이 라이브러리는 키를 포함하지 않습니다. 키 발급: <https://apick.app>
 
@@ -85,7 +85,7 @@ dotnet pack src/Apick.Api -c Release    # net8.0 + net6.0 패키지
 
 ## English
 
-A dependency-free .NET 8 / .NET 6 client for the [APICK](https://apick.app) RESTful API (730 services: Korean business lookup, identity checks, OCR, parcel tracking, real estate, web reading/search/crawl, AI tools). It uses only `HttpClient`.
+A dependency-free .NET 8 / .NET 6 client for the [APICK](https://apick.app) RESTful API (756 services: Korean business lookup, identity checks, OCR, parcel tracking, real estate, web reading/search/crawl, AI tools). It uses only `HttpClient`.
 
 > You need your own API key. The library ships none. Get one at <https://apick.app>.
 

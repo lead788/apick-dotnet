@@ -78,7 +78,7 @@ public class ApickClientTests
     [Fact]
     public void ServicesTableIsComplete()
     {
-        Assert.Equal(730, ApickClient.Services.Count);
+        Assert.Equal(756, ApickClient.Services.Count);
         Assert.Equal("/rest/biz_detail", ApickClient.Services["businessDetails"].Endpoint);
     }
 

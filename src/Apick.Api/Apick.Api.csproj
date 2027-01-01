@@ -11,7 +11,7 @@
     <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
 
     <PackageId>Apick.Api</PackageId>
-    <Version>1.1.1</Version>
+    <Version>1.1.2</Version>
     <Authors>APICK</Authors>
     <Company>APICK</Company>
     <Product>APICK API client for .NET</Product>
